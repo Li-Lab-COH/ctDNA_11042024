@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/bin/bash Practice by Helya
 #SBATCH --job-name=bwa_alignment        # Job name
 #SBATCH --output=/home/janzules/ctDNA_11042024/code/slurmOutput/bwaAlignment.out  # Standard output log
 #SBATCH --error=/home/janzules/ctDNA_11042024/code/slurmOutput/bwaAlignment.err   # Standard error log
